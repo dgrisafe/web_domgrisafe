@@ -1,7 +1,7 @@
 ---
 title: "Dominic Grisafe, MD PhD"
 ---
-<div id="kill-the-footer"></div></div></div></div>
+<div id="kill-the-footer"></div>
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE)
 source("utils.R")
