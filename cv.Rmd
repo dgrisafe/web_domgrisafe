@@ -30,6 +30,7 @@ I am a psychiatry resident at the University of Illinois Chicago pursuing fellow
 
 <!-- ```{r include=FALSE, child="cv_child/_quality_improvement.md"} -->
 <!--``` -->
+
 ```{r include=FALSE, child="cv_child/_conference_presentations.md"}
 ```
 
