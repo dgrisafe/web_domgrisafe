@@ -1,7 +1,7 @@
 ---
 title: "Dominic Grisafe, MD PhD"
 ---
-<div id="kill-the-footer"></div>
+<div id="kill-the-footer"></div></div></div></div>
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE)
 source("utils.R")
@@ -34,5 +34,3 @@ I am a psychiatry resident at the University of Illinois Chicago pursuing fellow
 
 ```{r include=FALSE, child="cv_child/_awards.md"}
 ```
-
-<div style="text-align: center;"><hr>[Download PDF](documents/Grisafe_CV_20260222.pdf)</div>
