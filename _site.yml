@@ -6,23 +6,8 @@ navbar:
       href: index.html
       icon: fa-pen
     - text: "Forms"
+      href: forms.html
       icon: fa-list
-      menu:
-        - text: "Templates"
-          href: template.html
-          icon: fa-copy
-        - text: "On Call"
-          href: call.html
-          icon: fa-phone  
-        - text: "Outpatient"
-          href: outpatient.html
-          icon: fa-comments 
-    - text: "GitHub"
-      href: https://github.com/dgrisafe
-      icon: fa-github
-    - text: "CV"
-      href: cv.html
-      icon: fa-file
 output:
   html_document:
     theme: yeti

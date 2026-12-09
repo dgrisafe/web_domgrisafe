@@ -1,0 +1,42 @@
+---
+title: "Forms"
+---
+<style>
+#site-footer {display: none !important;}
+</style>
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+source("utils.R")
+```
+
+## Templates
+
+Blank templates with preferred style
+
+* [Blank Slides Copy](https://bit.ly/blankslidescopy) will copy the blank slides presentation file to a personal Google Drive
+* [Blank Word Template](https://bit.ly/blankwordtemp) will download a word template file
+
+## On Call
+
+* [History & Physical Psychiatry](documents/hppsychiatry20260622.pdf)
+
+<!-- * [Google Drive](https://www.bit.ly/hppsychiatry) -->
+
+* [Inpatient Follow-Up](documents/inptfu20260623.pdf)
+
+<!-- * [Google Drive](https://www.bit.ly/inptfu) -->
+
+### Illinois Documents
+
+* [Application for Voluntary Admission](https://www.dhs.state.il.us/onenetlibrary/12/documents/Forms/IL462-2202M.pdf)
+* [Petition for Involuntary Admission](https://www.dhs.state.il.us/onenetlibrary/12/documents/Forms/IL462-2005.pdf)
+* [Inpatient Certificate](https://www.dhs.state.il.us/onenetlibrary/12/documents/Forms/IL462-2006.pdf)
+* [Consent to Medication](https://www.dhs.state.il.us/onenetlibrary/12/documents/Forms/IL462-0012MA.pdf)
+* [Restriction of Rights](https://www.dhs.state.il.us/onenetlibrary/12/documents/Forms/IL462-2004M.pdf)
+* [Uniform Screening and Referral Form](https://www.dhs.state.il.us/onenetlibrary/12/documents/Forms/IL462-1222.pdf)
+
+## Outpatient
+
+### [FMLA: Forms](https://www.dol.gov/agencies/whd/fmla/forms)
+
+* [Employee’s serious health condition, form WH-380-E](https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/WH-380-E.pdf)
